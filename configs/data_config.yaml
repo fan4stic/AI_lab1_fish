@@ -1,0 +1,27 @@
+seed: 42
+scheme: BIO
+n_positive_records: 96
+n_negative_records: 34
+min_total_records: 120
+min_negative_records: 30
+min_entities_per_class: 25
+grouping_strategy: "disjoint_patient_and_template_family"
+
+split_counts:
+  train:
+    positive: 58
+    negative: 20
+  val:
+    positive: 19
+    negative: 7
+  test:
+    positive: 19
+    negative: 7
+
+outputs:
+  all_jsonl: "data/synthetic_corpus.jsonl"
+  train_jsonl: "data/train.jsonl"
+  val_jsonl: "data/val.jsonl"
+  test_jsonl: "data/test.jsonl"
+  stats_json: "data/dataset_stats.json"
+  templates_json: "data/templates_snapshot.json"

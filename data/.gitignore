@@ -1,0 +1,9 @@
+# Не помещать в репозиторий закрытые или крупные сырые датасеты
+NOTEEVENTS.csv
+notes.txt
+*.p
+*.pkl
+*.parquet
+*.zip
+*.tar.gz
+raw/

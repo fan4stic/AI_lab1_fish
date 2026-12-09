@@ -1,0 +1,193 @@
+{
+  "seed": 42,
+  "scheme": "BIO",
+  "entity_classes": [
+    "ИМЯ",
+    "ДАТА",
+    "ТЕЛЕФОН",
+    "ПОЧТА",
+    "ИДЕНТИФИКАТОР",
+    "МЕСТО",
+    "ОРГАНИЗАЦИЯ",
+    "ВОЗРАСТ"
+  ],
+  "bio_labels": [
+    "O",
+    "B-ИМЯ",
+    "I-ИМЯ",
+    "B-ДАТА",
+    "I-ДАТА",
+    "B-ТЕЛЕФОН",
+    "I-ТЕЛЕФОН",
+    "B-ПОЧТА",
+    "I-ПОЧТА",
+    "B-ИДЕНТИФИКАТОР",
+    "I-ИДЕНТИФИКАТОР",
+    "B-МЕСТО",
+    "I-МЕСТО",
+    "B-ОРГАНИЗАЦИЯ",
+    "I-ОРГАНИЗАЦИЯ",
+    "B-ВОЗРАСТ",
+    "I-ВОЗРАСТ"
+  ],
+  "positive_template_families": [
+    {
+      "family_id": "train_outpatient",
+      "split": "train",
+      "origin": "user_coauthored",
+      "description": "Первичный осмотр терапевта с переносами и склонением"
+    },
+    {
+      "family_id": "train_lab_referral",
+      "split": "train",
+      "origin": "user_coauthored",
+      "description": "Направление в лабораторию"
+    },
+    {
+      "family_id": "train_discharge_short",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Краткая выписка стационара с двумя датами"
+    },
+    {
+      "family_id": "train_neurology",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Консультация невролога с эпонимом"
+    },
+    {
+      "family_id": "train_vaccination",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Протокол вакцинации"
+    },
+    {
+      "family_id": "train_surgery_followup",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Перевязочный журнал"
+    },
+    {
+      "family_id": "train_telemed",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Телемедицинская консультация"
+    },
+    {
+      "family_id": "train_ultrasound",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Протокол УЗИ с размерами органов"
+    },
+    {
+      "family_id": "train_recipe",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Лист назначений с дательным падежом"
+    },
+    {
+      "family_id": "val_home_visit",
+      "split": "val",
+      "origin": "user_coauthored",
+      "description": "Вызов врача на дом"
+    },
+    {
+      "family_id": "val_cardio_check",
+      "split": "val",
+      "origin": "synthetic_template",
+      "description": "Кардиологический осмотр"
+    },
+    {
+      "family_id": "val_physio",
+      "split": "val",
+      "origin": "synthetic_template",
+      "description": "Карта физиотерапии"
+    },
+    {
+      "family_id": "val_sick_leave",
+      "split": "val",
+      "origin": "synthetic_template",
+      "description": "Сведения о нетрудоспособности"
+    },
+    {
+      "family_id": "test_user_epicrisis",
+      "split": "test",
+      "origin": "user_coauthored",
+      "description": "Выписной эпикриз (на основе Примера 1 пользователя)"
+    },
+    {
+      "family_id": "test_ecg_protocol",
+      "split": "test",
+      "origin": "user_coauthored",
+      "description": "Протокол ЭКГ"
+    },
+    {
+      "family_id": "test_endo_consult",
+      "split": "test",
+      "origin": "synthetic_template",
+      "description": "Заключение эндокринолога"
+    },
+    {
+      "family_id": "test_emergency_sheet",
+      "split": "test",
+      "origin": "synthetic_template",
+      "description": "Лист приёмного отделения"
+    },
+    {
+      "family_id": "test_rehab_plan",
+      "split": "test",
+      "origin": "synthetic_template",
+      "description": "План реабилитации"
+    }
+  ],
+  "negative_template_families": [
+    {
+      "family_id": "neg_train_vitals",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: витальные показатели"
+    },
+    {
+      "family_id": "neg_train_blood_lab",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: общий анализ крови + эпоним"
+    },
+    {
+      "family_id": "neg_train_imaging",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: рентгенография"
+    },
+    {
+      "family_id": "neg_train_neuro",
+      "split": "train",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: неврологический статус + эпоним"
+    },
+    {
+      "family_id": "neg_val_biochem",
+      "split": "val",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: биохимия"
+    },
+    {
+      "family_id": "neg_val_therapy",
+      "split": "val",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: жалобы и рекомендации"
+    },
+    {
+      "family_id": "neg_test_user_clean",
+      "split": "test",
+      "origin": "user_coauthored",
+      "description": "Отрицательная: повторная явка (Пример 6)"
+    },
+    {
+      "family_id": "neg_test_ecg_clean",
+      "split": "test",
+      "origin": "synthetic_template",
+      "description": "Отрицательная: холтер ЭКГ + эпоним"
+    }
+  ]
+}

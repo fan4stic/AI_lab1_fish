@@ -1,0 +1,29 @@
+# Виртуальные окружения и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Секреты и локальные переменные окружения
+.env
+.env.*
+*.key
+*.pem
+
+# Тяжёлые веса моделей и временные артефакты обучения
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+runs/*/checkpoints/
+runs/*/model_*/
+runs/hf_cache/
+
+# Системные файлы
+.DS_Store
+Thumbs.db

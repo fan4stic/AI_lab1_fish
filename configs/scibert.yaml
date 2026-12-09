@@ -1,0 +1,19 @@
+experiment_name: "e0_scibert"
+model_name: "allenai/scibert_scivocab_uncased"
+subtoken_strategy: "consistent_i"
+selection_metric: "micro_f1"
+
+train_path: "data/train.jsonl"
+val_path: "data/val.jsonl"
+test_path: "data/test.jsonl"
+output_dir: "runs/e0_scibert"
+save_best_model: true
+
+seed: 42
+max_length: 256
+batch_size: 8
+epochs: 15
+learning_rate: 5.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0

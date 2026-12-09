@@ -1,0 +1,117 @@
+{
+  "total_records": 130,
+  "positive_records": 96,
+  "negative_records": 34,
+  "split_record_counts": {
+    "train": {
+      "total": 78,
+      "positive": 58,
+      "negative": 20
+    },
+    "val": {
+      "total": 26,
+      "positive": 19,
+      "negative": 7
+    },
+    "test": {
+      "total": 26,
+      "positive": 19,
+      "negative": 7
+    }
+  },
+  "group_counts_by_split": {
+    "train": 38,
+    "val": 13,
+    "test": 13
+  },
+  "template_families_by_split": {
+    "train": [
+      "neg_train_blood_lab",
+      "neg_train_imaging",
+      "neg_train_neuro",
+      "neg_train_vitals",
+      "train_discharge_short",
+      "train_lab_referral",
+      "train_neurology",
+      "train_outpatient",
+      "train_recipe",
+      "train_surgery_followup",
+      "train_telemed",
+      "train_ultrasound",
+      "train_vaccination"
+    ],
+    "val": [
+      "neg_val_biochem",
+      "neg_val_therapy",
+      "val_cardio_check",
+      "val_home_visit",
+      "val_physio",
+      "val_sick_leave"
+    ],
+    "test": [
+      "neg_test_ecg_clean",
+      "neg_test_user_clean",
+      "test_ecg_protocol",
+      "test_emergency_sheet",
+      "test_endo_consult",
+      "test_rehab_plan",
+      "test_user_epicrisis"
+    ]
+  },
+  "entity_counts_total": {
+    "ИМЯ": 96,
+    "ДАТА": 107,
+    "ТЕЛЕФОН": 76,
+    "ПОЧТА": 68,
+    "ИДЕНТИФИКАТОР": 90,
+    "МЕСТО": 96,
+    "ОРГАНИЗАЦИЯ": 96,
+    "ВОЗРАСТ": 96
+  },
+  "entity_counts_by_split": {
+    "train": {
+      "ИМЯ": 58,
+      "ДАТА": 65,
+      "ТЕЛЕФОН": 45,
+      "ПОЧТА": 39,
+      "ИДЕНТИФИКАТОР": 52,
+      "МЕСТО": 58,
+      "ОРГАНИЗАЦИЯ": 58,
+      "ВОЗРАСТ": 58
+    },
+    "val": {
+      "ИМЯ": 19,
+      "ДАТА": 23,
+      "ТЕЛЕФОН": 15,
+      "ПОЧТА": 14,
+      "ИДЕНТИФИКАТОР": 19,
+      "МЕСТО": 19,
+      "ОРГАНИЗАЦИЯ": 19,
+      "ВОЗРАСТ": 19
+    },
+    "test": {
+      "ИМЯ": 19,
+      "ДАТА": 19,
+      "ТЕЛЕФОН": 16,
+      "ПОЧТА": 15,
+      "ИДЕНТИФИКАТОР": 19,
+      "МЕСТО": 19,
+      "ОРГАНИЗАЦИЯ": 19,
+      "ВОЗРАСТ": 19
+    }
+  },
+  "total_entities": 725,
+  "bio_label_count": 17,
+  "checks_passed": {
+    "no_forbidden_real_contacts": true,
+    "valid_non_overlapping_char_spans": true,
+    "exact_bio_roundtrip": true,
+    "disjoint_groups_across_splits": true,
+    "disjoint_template_families_across_splits": true,
+    "all_class_quotas_met": true
+  },
+  "seed": 42,
+  "scheme": "BIO",
+  "grouping_strategy": "disjoint_patient_and_template_family",
+  "sha256_all_jsonl": "504ece864a31582d0410a97a587e79b1fe30cdc30ce9c34619be382dc2dae0cb"
+}
